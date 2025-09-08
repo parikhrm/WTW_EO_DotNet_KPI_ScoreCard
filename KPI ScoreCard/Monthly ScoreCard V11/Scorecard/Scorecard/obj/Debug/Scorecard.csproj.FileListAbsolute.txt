@@ -1,0 +1,171 @@
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2019\Adhoc\Rinkesh\Dot Net Projects\Visual Studio 2012\Monthly ScoreCard\Scorecard\Scorecard\bin\Debug\Scorecard.exe.config
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2019\Adhoc\Rinkesh\Dot Net Projects\Visual Studio 2012\Monthly ScoreCard\Scorecard\Scorecard\bin\Debug\Scorecard.exe
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2019\Adhoc\Rinkesh\Dot Net Projects\Visual Studio 2012\Monthly ScoreCard\Scorecard\Scorecard\bin\Debug\Scorecard.pdb
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2019\Adhoc\Rinkesh\Dot Net Projects\Visual Studio 2012\Monthly ScoreCard\Scorecard\Scorecard\obj\Debug\Scorecard.csprojResolveAssemblyReference.cache
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2019\Adhoc\Rinkesh\Dot Net Projects\Visual Studio 2012\Monthly ScoreCard\Scorecard\Scorecard\obj\Debug\Scorecard.Form1.resources
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2019\Adhoc\Rinkesh\Dot Net Projects\Visual Studio 2012\Monthly ScoreCard\Scorecard\Scorecard\obj\Debug\Scorecard.Properties.Resources.resources
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2019\Adhoc\Rinkesh\Dot Net Projects\Visual Studio 2012\Monthly ScoreCard\Scorecard\Scorecard\obj\Debug\Scorecard.csproj.GenerateResource.Cache
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2019\Adhoc\Rinkesh\Dot Net Projects\Visual Studio 2012\Monthly ScoreCard\Scorecard\Scorecard\obj\Debug\Scorecard.exe
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2019\Adhoc\Rinkesh\Dot Net Projects\Visual Studio 2012\Monthly ScoreCard\Scorecard\Scorecard\obj\Debug\Scorecard.pdb
+C:\Users\parikhrm\Desktop\Monthly ScoreCard\Scorecard\Scorecard\bin\Debug\Scorecard.exe.config
+C:\Users\parikhrm\Desktop\Monthly ScoreCard\Scorecard\Scorecard\obj\Debug\Scorecard.exe
+C:\Users\parikhrm\Desktop\Monthly ScoreCard\Scorecard\Scorecard\obj\Debug\Scorecard.pdb
+C:\Users\parikhrm\Desktop\Monthly ScoreCard\Scorecard\Scorecard\bin\Debug\Scorecard.exe
+C:\Users\parikhrm\Desktop\Monthly ScoreCard\Scorecard\Scorecard\bin\Debug\Scorecard.pdb
+C:\Users\parikhrm\Desktop\Monthly ScoreCard\Scorecard\Scorecard\obj\Debug\Scorecard.csprojResolveAssemblyReference.cache
+C:\Users\parikhrm\Desktop\Monthly ScoreCard\Scorecard\Scorecard\obj\Debug\Scorecard.Form1.resources
+C:\Users\parikhrm\Desktop\Monthly ScoreCard\Scorecard\Scorecard\obj\Debug\Scorecard.Properties.Resources.resources
+C:\Users\parikhrm\Desktop\Monthly ScoreCard\Scorecard\Scorecard\obj\Debug\Scorecard.csproj.GenerateResource.Cache
+C:\Users\parikhrm\Desktop\Monthly ScoreCard V1\Scorecard\Scorecard\bin\Debug\Scorecard.exe.config
+C:\Users\parikhrm\Desktop\Monthly ScoreCard V1\Scorecard\Scorecard\obj\Debug\Scorecard.exe
+C:\Users\parikhrm\Desktop\Monthly ScoreCard V1\Scorecard\Scorecard\obj\Debug\Scorecard.pdb
+C:\Users\parikhrm\Desktop\Monthly ScoreCard V1\Scorecard\Scorecard\bin\Debug\Scorecard.exe
+C:\Users\parikhrm\Desktop\Monthly ScoreCard V1\Scorecard\Scorecard\bin\Debug\Scorecard.pdb
+C:\Users\parikhrm\Desktop\Monthly ScoreCard V1\Scorecard\Scorecard\obj\Debug\Scorecard.csprojResolveAssemblyReference.cache
+C:\Users\parikhrm\Desktop\Monthly ScoreCard V1\Scorecard\Scorecard\obj\Debug\Scorecard.Form1.resources
+C:\Users\parikhrm\Desktop\Monthly ScoreCard V1\Scorecard\Scorecard\obj\Debug\Scorecard.Properties.Resources.resources
+C:\Users\parikhrm\Desktop\Monthly ScoreCard V1\Scorecard\Scorecard\obj\Debug\Scorecard.csproj.GenerateResource.Cache
+C:\Users\parikhrm\Desktop\Monthly ScoreCard V2\Scorecard\Scorecard\bin\Debug\Scorecard.exe.config
+C:\Users\parikhrm\Desktop\Monthly ScoreCard V2\Scorecard\Scorecard\obj\Debug\Scorecard.exe
+C:\Users\parikhrm\Desktop\Monthly ScoreCard V2\Scorecard\Scorecard\obj\Debug\Scorecard.pdb
+C:\Users\parikhrm\Desktop\Monthly ScoreCard V2\Scorecard\Scorecard\bin\Debug\Scorecard.exe
+C:\Users\parikhrm\Desktop\Monthly ScoreCard V2\Scorecard\Scorecard\bin\Debug\Scorecard.pdb
+C:\Users\parikhrm\Desktop\Monthly ScoreCard V2\Scorecard\Scorecard\obj\Debug\Scorecard.csprojResolveAssemblyReference.cache
+C:\Users\parikhrm\Desktop\Monthly ScoreCard V2\Scorecard\Scorecard\obj\Debug\Scorecard.Form1.resources
+C:\Users\parikhrm\Desktop\Monthly ScoreCard V2\Scorecard\Scorecard\obj\Debug\Scorecard.Properties.Resources.resources
+C:\Users\parikhrm\Desktop\Monthly ScoreCard V2\Scorecard\Scorecard\obj\Debug\Scorecard.csproj.GenerateResource.Cache
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2019\Adhoc\Rinkesh\Dot Net Projects\Visual Studio 2012\Monthly ScoreCard V2\Scorecard\Scorecard\bin\Debug\Scorecard.exe.config
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2019\Adhoc\Rinkesh\Dot Net Projects\Visual Studio 2012\Monthly ScoreCard V2\Scorecard\Scorecard\obj\Debug\Scorecard.exe
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2019\Adhoc\Rinkesh\Dot Net Projects\Visual Studio 2012\Monthly ScoreCard V2\Scorecard\Scorecard\obj\Debug\Scorecard.pdb
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2019\Adhoc\Rinkesh\Dot Net Projects\Visual Studio 2012\Monthly ScoreCard V2\Scorecard\Scorecard\bin\Debug\Scorecard.exe
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2019\Adhoc\Rinkesh\Dot Net Projects\Visual Studio 2012\Monthly ScoreCard V2\Scorecard\Scorecard\bin\Debug\Scorecard.pdb
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2019\Adhoc\Rinkesh\Dot Net Projects\Visual Studio 2012\Monthly ScoreCard V2\Scorecard\Scorecard\obj\Debug\Scorecard.csprojResolveAssemblyReference.cache
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2019\Adhoc\Rinkesh\Dot Net Projects\Visual Studio 2012\Monthly ScoreCard V2\Scorecard\Scorecard\obj\Debug\Scorecard.Form1.resources
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2019\Adhoc\Rinkesh\Dot Net Projects\Visual Studio 2012\Monthly ScoreCard V2\Scorecard\Scorecard\obj\Debug\Scorecard.Properties.Resources.resources
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2019\Adhoc\Rinkesh\Dot Net Projects\Visual Studio 2012\Monthly ScoreCard V2\Scorecard\Scorecard\obj\Debug\Scorecard.csproj.GenerateResource.Cache
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2019\Adhoc\Rinkesh\Dot Net Projects\Visual Studio 2012\Monthly ScoreCard V3\Scorecard\Scorecard\bin\Debug\Scorecard.exe.config
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2019\Adhoc\Rinkesh\Dot Net Projects\Visual Studio 2012\Monthly ScoreCard V3\Scorecard\Scorecard\obj\Debug\Scorecard.exe
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2019\Adhoc\Rinkesh\Dot Net Projects\Visual Studio 2012\Monthly ScoreCard V3\Scorecard\Scorecard\obj\Debug\Scorecard.pdb
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2019\Adhoc\Rinkesh\Dot Net Projects\Visual Studio 2012\Monthly ScoreCard V3\Scorecard\Scorecard\bin\Debug\Scorecard.exe
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2019\Adhoc\Rinkesh\Dot Net Projects\Visual Studio 2012\Monthly ScoreCard V3\Scorecard\Scorecard\bin\Debug\Scorecard.pdb
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2019\Adhoc\Rinkesh\Dot Net Projects\Visual Studio 2012\Monthly ScoreCard V3\Scorecard\Scorecard\obj\Debug\Scorecard.csprojResolveAssemblyReference.cache
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2019\Adhoc\Rinkesh\Dot Net Projects\Visual Studio 2012\Monthly ScoreCard V3\Scorecard\Scorecard\obj\Debug\Scorecard.Form1.resources
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2019\Adhoc\Rinkesh\Dot Net Projects\Visual Studio 2012\Monthly ScoreCard V3\Scorecard\Scorecard\obj\Debug\Scorecard.Properties.Resources.resources
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2019\Adhoc\Rinkesh\Dot Net Projects\Visual Studio 2012\Monthly ScoreCard V3\Scorecard\Scorecard\obj\Debug\Scorecard.csproj.GenerateResource.Cache
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2020\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V3\Scorecard\Scorecard\bin\Debug\Scorecard.exe.config
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2020\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V3\Scorecard\Scorecard\obj\Debug\Scorecard.exe
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2020\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V3\Scorecard\Scorecard\obj\Debug\Scorecard.pdb
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2020\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V4\Scorecard\Scorecard\bin\Debug\Scorecard.exe.config
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2020\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V4\Scorecard\Scorecard\obj\Debug\Scorecard.exe
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2020\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V4\Scorecard\Scorecard\obj\Debug\Scorecard.pdb
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2020\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V4\Scorecard\Scorecard\bin\Debug\Scorecard.exe
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2020\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V4\Scorecard\Scorecard\bin\Debug\Scorecard.pdb
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2020\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V4\Scorecard\Scorecard\obj\Debug\Scorecard.csprojResolveAssemblyReference.cache
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2020\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V4\Scorecard\Scorecard\obj\Debug\Scorecard.Form1.resources
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2020\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V4\Scorecard\Scorecard\obj\Debug\Scorecard.Properties.Resources.resources
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2020\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V4\Scorecard\Scorecard\obj\Debug\Scorecard.csproj.GenerateResource.Cache
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V4\Scorecard\Scorecard\bin\Debug\Scorecard.exe.config
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V4\Scorecard\Scorecard\obj\Debug\Scorecard.exe
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V4\Scorecard\Scorecard\obj\Debug\Scorecard.pdb
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V4\Scorecard\Scorecard\bin\Debug\Scorecard.exe
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V4\Scorecard\Scorecard\bin\Debug\Scorecard.pdb
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V4\Scorecard\Scorecard\obj\Debug\Scorecard.csprojResolveAssemblyReference.cache
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V4\Scorecard\Scorecard\obj\Debug\Scorecard.Form1.resources
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V4\Scorecard\Scorecard\obj\Debug\Scorecard.Properties.Resources.resources
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V4\Scorecard\Scorecard\obj\Debug\Scorecard.csproj.GenerateResource.Cache
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V5\Scorecard\Scorecard\bin\Debug\Scorecard.exe.config
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V5\Scorecard\Scorecard\obj\Debug\Scorecard.exe
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V5\Scorecard\Scorecard\obj\Debug\Scorecard.pdb
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V5\Scorecard\Scorecard\bin\Debug\Scorecard.exe
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V5\Scorecard\Scorecard\bin\Debug\Scorecard.pdb
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V5\Scorecard\Scorecard\obj\Debug\Scorecard.csprojResolveAssemblyReference.cache
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V5\Scorecard\Scorecard\obj\Debug\Scorecard.Form1.resources
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V5\Scorecard\Scorecard\obj\Debug\Scorecard.Form2.resources
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V5\Scorecard\Scorecard\obj\Debug\Scorecard.Properties.Resources.resources
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V5\Scorecard\Scorecard\obj\Debug\Scorecard.csproj.GenerateResource.Cache
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V6\Scorecard\Scorecard\bin\Debug\Scorecard.exe.config
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V6\Scorecard\Scorecard\obj\Debug\Scorecard.exe
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V6\Scorecard\Scorecard\obj\Debug\Scorecard.pdb
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V6\Scorecard\Scorecard\bin\Debug\Scorecard.exe
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V6\Scorecard\Scorecard\bin\Debug\Scorecard.pdb
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V6\Scorecard\Scorecard\obj\Debug\Scorecard.csprojResolveAssemblyReference.cache
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V6\Scorecard\Scorecard\obj\Debug\Scorecard.Form1.resources
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V6\Scorecard\Scorecard\obj\Debug\Scorecard.Form2.resources
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V6\Scorecard\Scorecard\obj\Debug\Scorecard.Properties.Resources.resources
+G:\Global Corporate & Data Strategy\Data Reference\PROCESS - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V6\Scorecard\Scorecard\obj\Debug\Scorecard.csproj.GenerateResource.Cache
+G:\Global Corporate & Data Strategy\Data Reference\Process - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V7\Scorecard\Scorecard\bin\Debug\Scorecard.exe.config
+G:\Global Corporate & Data Strategy\Data Reference\Process - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V7\Scorecard\Scorecard\obj\Debug\Scorecard.exe
+G:\Global Corporate & Data Strategy\Data Reference\Process - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V7\Scorecard\Scorecard\obj\Debug\Scorecard.pdb
+G:\Global Corporate & Data Strategy\Data Reference\Process - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V7\Scorecard\Scorecard\bin\Debug\Scorecard.exe
+G:\Global Corporate & Data Strategy\Data Reference\Process - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V7\Scorecard\Scorecard\bin\Debug\Scorecard.pdb
+G:\Global Corporate & Data Strategy\Data Reference\Process - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V7\Scorecard\Scorecard\obj\Debug\Scorecard.csprojResolveAssemblyReference.cache
+G:\Global Corporate & Data Strategy\Data Reference\Process - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V7\Scorecard\Scorecard\obj\Debug\Scorecard.Form1.resources
+G:\Global Corporate & Data Strategy\Data Reference\Process - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V7\Scorecard\Scorecard\obj\Debug\Scorecard.Form2.resources
+G:\Global Corporate & Data Strategy\Data Reference\Process - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V7\Scorecard\Scorecard\obj\Debug\Scorecard.Properties.Resources.resources
+G:\Global Corporate & Data Strategy\Data Reference\Process - MI\2021\Adhoc\Rinkesh\Dot Net Projects\KPI ScoreCard\Monthly ScoreCard V7\Scorecard\Scorecard\obj\Debug\Scorecard.csproj.GenerateResource.Cache
+I:\Backups\Dot Net Projects\2021\KPI ScoreCard\Monthly ScoreCard V7\Scorecard\Scorecard\bin\Debug\Scorecard.exe.config
+I:\Backups\Dot Net Projects\2021\KPI ScoreCard\Monthly ScoreCard V7\Scorecard\Scorecard\obj\Debug\Scorecard.exe
+I:\Backups\Dot Net Projects\2021\KPI ScoreCard\Monthly ScoreCard V7\Scorecard\Scorecard\obj\Debug\Scorecard.pdb
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V7\Scorecard\Scorecard\bin\Debug\Scorecard.exe.config
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V7\Scorecard\Scorecard\obj\Debug\Scorecard.exe
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V7\Scorecard\Scorecard\obj\Debug\Scorecard.pdb
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V8\Scorecard\Scorecard\bin\Debug\Scorecard.exe.config
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V8\Scorecard\Scorecard\obj\Debug\Scorecard.exe
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V8\Scorecard\Scorecard\obj\Debug\Scorecard.pdb
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V9\Scorecard\Scorecard\bin\Debug\Scorecard.exe.config
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V9\Scorecard\Scorecard\obj\Debug\Scorecard.exe
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V9\Scorecard\Scorecard\obj\Debug\Scorecard.pdb
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V9\Scorecard\Scorecard\bin\Debug\Scorecard.exe
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V9\Scorecard\Scorecard\bin\Debug\Scorecard.pdb
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V9\Scorecard\Scorecard\obj\Debug\Scorecard.csprojResolveAssemblyReference.cache
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V9\Scorecard\Scorecard\obj\Debug\Scorecard.Form1.resources
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V9\Scorecard\Scorecard\obj\Debug\Scorecard.Form2.resources
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V9\Scorecard\Scorecard\obj\Debug\Scorecard.ParamtersAddedbyLMs.resources
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V9\Scorecard\Scorecard\obj\Debug\Scorecard.Properties.Resources.resources
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V9\Scorecard\Scorecard\obj\Debug\Scorecard.csproj.GenerateResource.Cache
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V9\Scorecard\Scorecard\obj\Debug\Scorecard.AuditWorkflow.resources
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V10\Scorecard\Scorecard\bin\Debug\Scorecard.exe.config
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V10\Scorecard\Scorecard\obj\Debug\Scorecard.exe
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V10\Scorecard\Scorecard\obj\Debug\Scorecard.pdb
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V10\Scorecard\Scorecard\bin\Debug\Scorecard.exe
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V10\Scorecard\Scorecard\bin\Debug\Scorecard.pdb
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V10\Scorecard\Scorecard\obj\Debug\Scorecard.csprojResolveAssemblyReference.cache
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V10\Scorecard\Scorecard\obj\Debug\Scorecard.AuditWorkflow.resources
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V10\Scorecard\Scorecard\obj\Debug\Scorecard.Form1.resources
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V10\Scorecard\Scorecard\obj\Debug\Scorecard.Form2.resources
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V10\Scorecard\Scorecard\obj\Debug\Scorecard.ManagerFeedBack_Form.resources
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V10\Scorecard\Scorecard\obj\Debug\Scorecard.ParamtersAddedbyLMs.resources
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V10\Scorecard\Scorecard\obj\Debug\Scorecard.Properties.Resources.resources
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V10\Scorecard\Scorecard\obj\Debug\Scorecard.csproj.GenerateResource.Cache
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\bin\Debug\Scorecard.exe.config
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\obj\Debug\Scorecard.exe
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\obj\Debug\Scorecard.pdb
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\bin\Debug\Scorecard.exe
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\bin\Debug\Scorecard.pdb
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\obj\Debug\Scorecard.csprojResolveAssemblyReference.cache
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\obj\Debug\Scorecard.AuditWorkflow.resources
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\obj\Debug\Scorecard.Form1.resources
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\obj\Debug\Scorecard.Form2.resources
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\obj\Debug\Scorecard.ManagerFeedBack_Form.resources
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\obj\Debug\Scorecard.ParamtersAddedbyLMs.resources
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\obj\Debug\Scorecard.Properties.Resources.resources
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\EDS Backups\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\obj\Debug\Scorecard.csproj.GenerateResource.Cache
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\Azure - EO - Projects\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\bin\Debug\Scorecard.exe.config
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\Azure - EO - Projects\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\obj\Debug\Scorecard.exe
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\Azure - EO - Projects\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\obj\Debug\Scorecard.pdb
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\Azure - EO - Projects\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\bin\Debug\Scorecard.exe
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\Azure - EO - Projects\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\bin\Debug\Scorecard.pdb
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\Azure - EO - Projects\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\obj\Debug\Scorecard.csprojResolveAssemblyReference.cache
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\Azure - EO - Projects\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\obj\Debug\Scorecard.AuditWorkflow.resources
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\Azure - EO - Projects\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\obj\Debug\Scorecard.Form1.resources
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\Azure - EO - Projects\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\obj\Debug\Scorecard.Form2.resources
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\Azure - EO - Projects\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\obj\Debug\Scorecard.ManagerFeedBack_Form.resources
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\Azure - EO - Projects\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\obj\Debug\Scorecard.ParamtersAddedbyLMs.resources
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\Azure - EO - Projects\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\obj\Debug\Scorecard.Properties.Resources.resources
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\Azure - EO - Projects\Dot Net Projects\TCTO_2022\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\obj\Debug\Scorecard.csproj.GenerateResource.Cache
+C:\Users\ParikhRm\Downloads\OneDrive_2024-10-01\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\bin\Debug\Scorecard.exe.config
+C:\Users\ParikhRm\Downloads\OneDrive_2024-10-01\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\obj\Debug\Scorecard.exe
+C:\Users\ParikhRm\Downloads\OneDrive_2024-10-01\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\obj\Debug\Scorecard.pdb
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\Azure - EO - Projects\Dot Net Projects\TCTO_2025\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\bin\Debug\Scorecard.exe.config
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\Azure - EO - Projects\Dot Net Projects\TCTO_2025\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\obj\Debug\Scorecard.exe
+C:\Users\ParikhRm\OneDrive - Willis Towers Watson\Azure - EO - Projects\Dot Net Projects\TCTO_2025\KPI ScoreCard\Monthly ScoreCard V11\Scorecard\Scorecard\obj\Debug\Scorecard.pdb

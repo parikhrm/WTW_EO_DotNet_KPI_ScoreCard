@@ -1,0 +1,12 @@
+1. Add CMF - numbers (1,2) - Done
+2. Add Escalations 
+3. Randomizer should not give repetition of cases for the first 15 days. After 15 days it can come - Done
+4. Add Assigned to in Audit tool manual field - Done
+5. Remove requested by - Done
+6. Rename : Open items >60 days and >5 days - Done
+7. Trigger on audit table for updates - Done
+8. Remove pending open items for update KPIs - Done
+
+
+2nd June 2023
+AOM Discrepancies
